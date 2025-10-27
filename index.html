@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Janki Musical - Premium Musical Instruments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="sita ma.jpg" alt="Goddess Sita" class="goddess-icon">
+                <h1>🎵 Shree Janki Musical 🎵</h1>
+            </div>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#custom">Custom Order</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <label for="cart-toggle" class="cart-btn">
+                    Cart (<span id="cart-count">2</span>)
+                </label>
+                <label for="login-toggle" class="login-btn">Login</label>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="slideshow-container">
+            <div class="slide active">
+                <img src="https://via.placeholder.com/1200x600/8B4513/FFFFFF?text=Premium+Guitars" alt="Premium Guitars">
+            </div>
+            <div class="slide">
+                <img src="https://via.placeholder.com/1200x600/FFD700/000000?text=Wind+Instruments" alt="Wind Instruments">
+            </div>
+            <div class="slide">
+                <img src="https://via.placeholder.com/1200x600/2F4F4F/FFFFFF?text=Percussion+Sets" alt="Percussion Sets">
+            </div>
+            <div class="slide">
+                <img src="https://via.placeholder.com/1200x600/654321/FFFFFF?text=Keyboards" alt="Keyboards">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h2>🎼 Divine Musical Excellence Since 1985 🎼</h2>
+            <p>Discover premium instruments and custom creations tailored to your musical journey</p>
+            <div class="hero-buttons">
+                <a href="#products" class="cta-btn primary">Shop Now</a>
+                <a href="#custom" class="cta-btn secondary">Customize Instrument</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Shop Our Premium Collection</h2>
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Instruments</button>
+                <button class="category-btn" data-category="string">String</button>
+                <button class="category-btn" data-category="wind">Wind</button>
+                <button class="category-btn" data-category="percussion">Percussion</button>
+                <button class="category-btn" data-category="keyboard">Keyboard</button>
+            </div>
+            <div class="product-grid">
+                <!-- String Instruments -->
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Acoustic+Guitar" alt="Acoustic Guitar">
+                    <div class="product-info">
+                        <h3>Premium Acoustic Guitar</h3>
+                        <p class="description">Handcrafted solid wood construction</p>
+                        <p class="price">₹89,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/4169E1/FFFFFF?text=Electric+Guitar" alt="Electric Guitar">
+                    <div class="product-info">
+                        <h3>Electric Guitar Pro</h3>
+                        <p class="description">Professional grade with premium pickups</p>
+                        <p class="price">₹1,29,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B0000/FFFFFF?text=Violin" alt="Violin">
+                    <div class="product-info">
+                        <h3>Handcrafted Violin</h3>
+                        <p class="description">European spruce top, maple back</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/654321/FFFFFF?text=Classical+Guitar" alt="Classical Guitar">
+                    <div class="product-info">
+                        <h3>Classical Guitar</h3>
+                        <p class="description">Nylon strings, cedar top</p>
+                        <p class="price">₹69,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Bass+Guitar" alt="Bass Guitar">
+                    <div class="product-info">
+                        <h3>Electric Bass Guitar</h3>
+                        <p class="description">4-string precision bass</p>
+                        <p class="price">₹99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B0000/FFFFFF?text=Cello" alt="Cello">
+                    <div class="product-info">
+                        <h3>Professional Cello</h3>
+                        <p class="description">Full size with bow and case</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/DAA520/FFFFFF?text=Banjo" alt="Banjo">
+                    <div class="product-info">
+                        <h3>5-String Banjo</h3>
+                        <p class="description">Resonator back, maple neck</p>
+                        <p class="price">₹79,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Mandolin" alt="Mandolin">
+                    <div class="product-info">
+                        <h3>Acoustic Mandolin</h3>
+                        <p class="description">8-string traditional design</p>
+                        <p class="price">₹59,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B0000/FFFFFF?text=Viola" alt="Viola">
+                    <div class="product-info">
+                        <h3>Student Viola</h3>
+                        <p class="description">Perfect for beginners</p>
+                        <p class="price">₹1,29,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="string">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Ukulele" alt="Ukulele">
+                    <div class="product-info">
+                        <h3>Concert Ukulele</h3>
+                        <p class="description">Mahogany body, perfect tone</p>
+                        <p class="price">₹29,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wind Instruments -->
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Saxophone" alt="Saxophone">
+                    <div class="product-info">
+                        <h3>Alto Saxophone</h3>
+                        <p class="description">Professional grade brass</p>
+                        <p class="price">₹1,89,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/C0C0C0/000000?text=Flute" alt="Flute">
+                    <div class="product-info">
+                        <h3>Concert Flute</h3>
+                        <p class="description">Silver-plated, closed holes</p>
+                        <p class="price">₹1,29,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Trumpet" alt="Trumpet">
+                    <div class="product-info">
+                        <h3>Bb Trumpet</h3>
+                        <p class="description">Brass with gold lacquer finish</p>
+                        <p class="price">₹99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Clarinet" alt="Clarinet">
+                    <div class="product-info">
+                        <h3>Bb Clarinet</h3>
+                        <p class="description">Grenadilla wood body</p>
+                        <p class="price">₹1,59,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Trombone" alt="Trombone">
+                    <div class="product-info">
+                        <h3>Tenor Trombone</h3>
+                        <p class="description">F attachment, brass construction</p>
+                        <p class="price">₹1,79,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Oboe" alt="Oboe">
+                    <div class="product-info">
+                        <h3>Professional Oboe</h3>
+                        <p class="description">Grenadilla wood, silver keys</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Bassoon" alt="Bassoon">
+                    <div class="product-info">
+                        <h3>Student Bassoon</h3>
+                        <p class="description">Maple body, nickel keys</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=French+Horn" alt="French Horn">
+                    <div class="product-info">
+                        <h3>French Horn</h3>
+                        <p class="description">F/Bb double horn</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Tuba" alt="Tuba">
+                    <div class="product-info">
+                        <h3>Concert Tuba</h3>
+                        <p class="description">4-valve, brass construction</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wind">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Recorder" alt="Recorder">
+                    <div class="product-info">
+                        <h3>Wooden Recorder</h3>
+                        <p class="description">Soprano, boxwood construction</p>
+                        <p class="price">₹19,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Percussion Instruments -->
+                <div class="product-card" data-category="percussion">
+                    <img src="https://via.placeholder.com/300x200/2F4F4F/FFFFFF?text=Drums" alt="Drum Set">
+                    <div class="product-info">
+                        <h3>Professional Drum Set</h3>
+                        <p class="description">5-piece kit with cymbals</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="percussion">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Djembe" alt="Djembe">
+                    <div class="product-info">
+                        <h3>African Djembe</h3>
+                        <p class="description">Goatskin head, carved wood</p>
+                        <p class="price">₹29,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="percussion">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Timpani" alt="Timpani">
+                    <div class="product-info">
+                        <h3>Concert Timpani</h3>
+                        <p class="description">32" copper bowl, pedal tuning</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="percussion">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Cajon" alt="Cajon">
+                    <div class="product-info">
+                        <h3>Flamenco Cajon</h3>
+                        <p class="description">Birch construction, snare wires</p>
+                        <p class="price">₹39,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="percussion">
+                    <img src="https://via.placeholder.com/300x200/FFD700/000000?text=Xylophone" alt="Xylophone">
+                    <div class="product-info">
+                        <h3>Concert Xylophone</h3>
+                        <p class="description">Rosewood bars, 3.5 octave</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keyboard Instruments -->
+                <div class="product-card" data-category="keyboard">
+                    <img src="https://via.placeholder.com/300x200/654321/FFFFFF?text=Piano" alt="Digital Piano">
+                    <div class="product-info">
+                        <h3>Digital Piano</h3>
+                        <p class="description">88 weighted keys, multiple voices</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="keyboard">
+                    <img src="https://via.placeholder.com/300x200/000000/FFFFFF?text=Grand+Piano" alt="Grand Piano">
+                    <div class="product-info">
+                        <h3>Baby Grand Piano</h3>
+                        <p class="description">5'1" ebony finish, premium sound</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="keyboard">
+                    <img src="https://via.placeholder.com/300x200/4169E1/FFFFFF?text=Synthesizer" alt="Synthesizer">
+                    <div class="product-info">
+                        <h3>Analog Synthesizer</h3>
+                        <p class="description">61-key, multiple oscillators</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="keyboard">
+                    <img src="https://via.placeholder.com/300x200/8B4513/FFFFFF?text=Organ" alt="Organ">
+                    <div class="product-info">
+                        <h3>Digital Organ</h3>
+                        <p class="description">Dual manual, pedal board</p>
+                        <p class="price">₹1,99,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="keyboard">
+                    <img src="https://via.placeholder.com/300x200/654321/FFFFFF?text=Keyboard" alt="Keyboard">
+                    <div class="product-info">
+                        <h3>Portable Keyboard</h3>
+                        <p class="description">61-key, built-in rhythms</p>
+                        <p class="price">₹59,900</p>
+                        <div class="product-buttons">
+                            <label for="cart-toggle" class="add-to-cart">Add to Cart</label>
+                            <button class="buy-now">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Orders Section -->
+    <section id="custom" class="custom-orders">
+        <div class="container">
+            <h2>Custom Instrument Orders</h2>
+            <div class="custom-content">
+                <form class="custom-form">
+                    <div class="form-group">
+                        <label for="instrument-type">Instrument Type</label>
+                        <select id="instrument-type" required>
+                            <option value="">Select Instrument</option>
+                            <option value="guitar">Guitar</option>
+                            <option value="violin">Violin</option>
+                            <option value="piano">Piano</option>
+                            <option value="drums">Drums</option>
+                            <option value="saxophone">Saxophone</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="material">Material</label>
+                        <select id="material">
+                            <option value="mahogany">Mahogany</option>
+                            <option value="maple">Maple</option>
+                            <option value="rosewood">Rosewood</option>
+                            <option value="ebony">Ebony</option>
+                            <option value="spruce">Spruce</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="color">Color/Finish</label>
+                        <select id="color">
+                            <option value="natural">Natural Wood</option>
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                            <option value="sunburst">Sunburst</option>
+                            <option value="cherry">Cherry Red</option>
+                            <option value="custom">Custom Color</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="body-shape">Body Shape</label>
+                        <select id="body-shape">
+                            <option value="dreadnought">Dreadnought</option>
+                            <option value="concert">Concert</option>
+                            <option value="jumbo">Jumbo</option>
+                            <option value="parlor">Parlor</option>
+                            <option value="custom">Custom Shape</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="size">Size</label>
+                        <select id="size">
+                            <option value="full">Full Size</option>
+                            <option value="3/4">3/4 Size</option>
+                            <option value="1/2">1/2 Size</option>
+                            <option value="1/4">1/4 Size</option>
+                            <option value="custom">Custom Size</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="length">Length (cm)</label>
+                            <input type="number" id="length" min="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="width">Width (cm)</label>
+                            <input type="number" id="width" min="1">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes">Special Notes</label>
+                        <textarea id="notes" rows="4" placeholder="Any special requirements or preferences..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="upload">Upload Reference Image</label>
+                        <div class="upload-placeholder">
+                            <input type="file" id="upload" accept="image/*">
+                            <span>Click to upload or drag image here</span>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Place Custom Order</button>
+                    <button type="button" class="cancel-btn">Cancel Order</button>
+                </form>
+                
+                <div class="custom-preview">
+                    <div class="preview-area">
+                        <h3>Preview</h3>
+                        <div class="preview-image">
+                            <img src="https://via.placeholder.com/300x400/DDD/666?text=Your+Custom+Instrument" alt="Custom Instrument Preview">
+                        </div>
+                    </div>
+                    
+                    <div class="price-card">
+                        <h3>Estimated Price</h3>
+                        <div class="price-breakdown">
+                            <div class="price-item">
+                                <span>Base Price:</span>
+                                <span>₹1,50,000</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Customization:</span>
+                                <span>₹30,000</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Premium Finish:</span>
+                                <span>₹20,000</span>
+                            </div>
+                            <div class="price-total">
+                                <span>Total:</span>
+                                <span>₹2,00,000</span>
+                            </div>
+                        </div>
+                        <p class="delivery-time">Estimated delivery: 6-8 weeks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Panel -->
+    <input type="checkbox" id="cart-toggle" class="modal-toggle">
+    <div class="modal-overlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <label for="cart-toggle" class="close-btn">&times;</label>
+            </div>
+            <div class="cart-items">
+                <div class="cart-item">
+                    <div class="item-details">
+                        <span class="item-name">Acoustic Guitar</span>
+                        <span class="item-quantity">Qty: 1</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="item-price">₹89,900</span>
+                        <button class="remove-btn" onclick="this.parentElement.parentElement.remove(); updateCartCount();">×</button>
+                    </div>
+                </div>
+                <div class="cart-item">
+                    <div class="item-details">
+                        <span class="item-name">Electric Guitar Pro</span>
+                        <span class="item-quantity">Qty: 1</span>
+                    </div>
+                    <div class="item-actions">
+                        <span class="item-price">₹1,29,900</span>
+                        <button class="remove-btn" onclick="this.parentElement.parentElement.remove(); updateCartCount();">×</button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-total">
+                <strong>Total: ₹2,19,800</strong>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <input type="checkbox" id="login-toggle" class="modal-toggle">
+    <div class="modal-overlay">
+        <div class="auth-modal">
+            <div class="auth-header">
+                <h3>Login</h3>
+                <label for="login-toggle" class="close-btn">&times;</label>
+            </div>
+            <form class="auth-form">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+                <button type="button" class="guest-btn">Continue as Guest</button>
+                <p>Don't have an account? <label for="register-toggle" class="switch-auth">Register</label></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <input type="checkbox" id="register-toggle" class="modal-toggle">
+    <div class="modal-overlay">
+        <div class="auth-modal">
+            <div class="auth-header">
+                <h3>Register</h3>
+                <label for="register-toggle" class="close-btn">&times;</label>
+            </div>
+            <form class="auth-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit">Register</button>
+                <button type="button" class="guest-btn">Continue as Guest</button>
+                <p>Already have an account? <label for="login-toggle" class="switch-auth">Login</label></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Shree Janki Musical</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Since 1985, Shree Janki Musical has been blessed to craft exceptional musical instruments that inspire musicians worldwide. Our devotion to music and commitment to quality has made us a trusted name in the industry.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>We believe that every musician deserves an instrument that reflects their unique style and sound. From handcrafted acoustic guitars to precision-engineered digital pianos, we provide instruments that meet the highest standards of quality and craftsmanship.</p>
+                    
+                    <h3>Quality Craftsmanship</h3>
+                    <p>Each instrument is carefully crafted by skilled artisans using premium materials sourced from around the world. Our attention to detail and commitment to excellence ensures that every instrument delivers exceptional sound and lasting durability.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/500x400/8B4513/FFFFFF?text=Craftsman+at+Work" alt="Craftsman working on instrument">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <h3>Get in Touch</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Visit Our Store</h3>
+                    <div class="info-item">
+                        <strong>Address:</strong>
+                        <p>123 Janki Music Street<br>Divine City, DC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Phone:</strong>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Email:</strong>
+                        <p>info@shreejankimusical.com</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Hours:</strong>
+                        <p>Mon-Fri: 9AM-7PM<br>Sat-Sun: 10AM-6PM</p>
+                    </div>
+                    <div class="map-placeholder">
+                        <img src="https://via.placeholder.com/400x200/DDD/666?text=Store+Location+Map" alt="Store Location Map">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🎵 Shree Janki Musical 🎵</h3>
+                    <p>Divine musical excellence since 1985</p>
+                    <div class="social-icons">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                        <a href="#">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#custom">Custom Orders</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">String Instruments</a></li>
+                        <li><a href="#">Wind Instruments</a></li>
+                        <li><a href="#">Percussion</a></li>
+                        <li><a href="#">Keyboards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Janki Musical. All rights reserved. | Designed with ❤️ for music lovers</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+    // Initialize cart on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        updateCartCount();
+    });
+    
+    function updateCartCount() {
+        const cartItems = document.querySelectorAll('.cart-item');
+        const cartCount = document.getElementById('cart-count');
+        const cartTotal = document.querySelector('.cart-total');
+        const checkoutBtn = document.querySelector('.checkout-btn');
+        
+        if (cartCount) cartCount.textContent = cartItems.length;
+        
+        // Hide cart options when empty
+        if (cartItems.length === 0) {
+            if (cartTotal) cartTotal.innerHTML = '<p style="text-align: center; color: #666; padding: 2rem;">Your cart is empty</p>';
+            if (checkoutBtn) checkoutBtn.style.display = 'none';
+        } else {
+            if (checkoutBtn) checkoutBtn.style.display = 'block';
+        }
+    }
+    
+    // Slideshow functionality
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    
+    function showSlide(index) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        slides[index].classList.add('active');
+    }
+    
+    function nextSlide() {
+        currentSlide = (currentSlide + 1) % slides.length;
+        showSlide(currentSlide);
+    }
+    
+    // Auto-advance slideshow every 3 seconds
+    setInterval(nextSlide, 3000);
+    
+    // Initialize slideshow
+    showSlide(0);
+    </script>
+</body>
+</html>
